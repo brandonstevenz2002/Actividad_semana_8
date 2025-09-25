@@ -1,0 +1,35 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <!-- Espacio vacio arriba -->
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="8dp"
+        android:layout_weight="1" />
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center"
+        android:padding="16dp">
+
+        <Button
+            style="?android:attr/buttonBarButtonStyle"
+            android:id="@+id/btnAbout"
+            android:layout_witdh="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Go to About"
+            android:layout_marginEnd="16dp"/>
+
+        <Button
+            style="?android:attr/buttonBarButtonStyle"
+            android:id="@+id/btnServices"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Go to services"/>
+    </LinearLayout>
+</LinearLayout>
